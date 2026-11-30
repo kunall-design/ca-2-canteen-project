@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Canteen</title>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">✳</div>
+      <div>
+        Campus Canteen
+        <small>Good food. Good breaks.</small>
+      </div>
+    </div>
+    <div class="nav-note">Made for your campus <span>●</span></div>
+  </header>
+
+  <main class="layout">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">The daily menu</div>
+        <h1>A little break,<br>made delicious.</h1>
+        <p>Fresh favourites from your campus kitchen.</p>
+      </div>
+      <div class="open-pill">Canteen is open</div>
+    </section>
+
+    <div class="content">
+      <section aria-label="Food menu">
+        <div class="menu-heading">
+          <h2>Student favourites</h2>
+          <span>6 fresh picks</span>
+        </div>
+        <div class="menu-grid" id="menu"></div>
+      </section>
+
+      <aside class="cart" aria-label="Shopping cart">
+        <div class="cart-head">
+          <h2>Your tray <span class="count" id="cart-count">0</span></h2>
+          <button class="clear-btn" id="clear-cart" type="button">
+            Clear cart
+          </button>
+        </div>
+
+        <div class="cart-items" id="cart-items" aria-live="polite"></div>
+
+        <div class="bill">
+          <div class="subtotal">
+            <span>Items total</span>
+            <span id="subtotal">₹0</span>
+          </div>
+          <div class="total">
+            <span>Total bill</span>
+            <strong id="total">₹0</strong>
+          </div>
+          <p class="bill-note">Prices are in Indian rupees · Pay at the counter</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="footer">A campus classic, served fresh every day.</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
